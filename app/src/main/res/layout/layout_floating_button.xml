@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/floating_button_background"
+    android:padding="8dp">
+
+    <ImageButton
+        android:id="@+id/floating_button"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/floating_button_circle"
+        android:src="@drawable/ic_gamepad"
+        android:scaleType="centerInside"
+        android:contentDescription="GameBlaster Button"
+        android:layout_marginBottom="4dp"/>
+
+    <ImageButton
+        android:id="@+id/close_button"
+        android:layout_width="56dp"
+        android:layout_height="28dp"
+        android:background="@drawable/floating_button_close"
+        android:src="@drawable/ic_close"
+        android:scaleType="centerInside"
+        android:contentDescription="Close Button"/>
+
+</LinearLayout>
